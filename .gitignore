@@ -1,0 +1,11 @@
+# Oq ro'yxat: GitHub'ga faqat kod, model va jamlangan metrikalar chiqadi.
+# data*/ (CSV), logs/, repos*/, REPORT.md va boshqa papkalar hech qachon qo'shilmaydi.
+/*
+!/.gitignore
+!/*.py
+!/requirements.txt
+!/README.md
+!/space/
+!/figures/
+!/model_deploy_issue/
+__pycache__/

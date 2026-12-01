@@ -1,0 +1,11 @@
+scikit-learn>=1.5
+pandas
+numpy
+joblib
+lightgbm
+shap
+gradio
+huggingface_hub
+scipy
+matplotlib
+lizard
